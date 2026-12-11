@@ -2,9 +2,9 @@
 
 Public, sanitized case studies of AI automation and web systems by **Vijay Kumaran**.
 
-I build practical websites, business systems, and AI automations that reduce manual work and run reliably every day.
+I turn customer problems into working web and AI systems: self-employed since 2014 through referrals, adding AI systems to client work since 2024.
 
-**Work with me:** [element.bendr@gmail.com](mailto:element.bendr@gmail.com)
+[Play my résumé](https://e1m1-resume.element-bendr.workers.dev) · [LinkedIn](https://www.linkedin.com/in/vijay-kumaran-12792616/) · [Email](mailto:element.bendr@gmail.com)
 
 ## Cloudflare Daily News Intelligence Agent — newsharness
 
@@ -28,16 +28,16 @@ I build practical websites, business systems, and AI automations that reduce man
 
 - **System:** Multi-site institutional publishing system.
 - **Problem solved:** Institutions need to manage notices, PDFs, galleries, metadata, and public updates without depending on a developer for every small change.
-- **What it does:** Three public static websites plus one private admin app, with shared UI/config/content/storage/validation packages, Cloudflare Pages target, R2 storage docs, admin access docs, build/QA commands, and handover documentation.
+- **What it does:** Three public websites run from one private staff admin panel. Staff upload notices and photos to any of the three sites, and only authorised approvers can publish. Cloudflare Pages hosts all four sites, R2 stores notices and galleries, and Cloudflare Access controls staff sign-in.
 - **What this proves:** Business/admin system delivery, multi-site monorepo architecture, staff publishing workflows, Cloudflare deployment planning, production readiness, and handover discipline.
-- **Status:** Built institutional publishing system.
+- **Status:** Live, with 70 notices and 108 gallery images, all on Cloudflare's free plan.
 - **Public/private note:** The repository is private. This public case study is sanitized; source and client material are not published. Live public sites: [Kalyani Patil Degree College](https://www.kpcollege.in/) and [Kalyani Patil Law College](https://kalyanipatillawcollege.in/).
 
 ## SteelMade — production furniture brand website
 
 - **System:** Production furniture brand website.
 - **Problem solved:** A furniture/manufacturing brand needed a professional web presence with product/category discovery and enquiry paths.
-- **What it does:** Production website using Next.js, TypeScript, Cloudinary, Netlify, and Cloudflare for responsive brand presentation, product/category navigation, and quote/enquiry-focused flows.
+- **What it does:** Production website using Next.js, TypeScript, Sanity for content editing, Cloudinary, and Netlify for responsive brand presentation, product/category navigation, and quote/enquiry-focused flows.
 - **What this proves:** Real client delivery, production website build, media-heavy brand website, deployment workflow, and client-facing business outcome.
 - **Status:** Production client website.
 - **Public/private note:** [Live site](https://steelmade.co.in/) and [public implementation](https://github.com/element-bendr/steelmade-cloudiary) are available.
