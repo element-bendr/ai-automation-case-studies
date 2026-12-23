@@ -12,7 +12,7 @@ Each project below shows one ability. Live work comes first; prototypes are labe
 | [PCAS](#pcas-ai-job-search-system) | AI where a person approves every consequential action | Daily collection live | [Watch the demo](https://e1m1-resume.element-bendr.workers.dev/media/pcas-demo.mp4) (84 s) |
 | [SteelMade](#steelmade) | Business website with editable content | Live | [Site](https://steelmade.co.in/) · [Code](https://github.com/element-bendr/steelmade-cloudiary) |
 | [e1m1](#e1m1-playable-résumé) | Interactive 3D in the browser | Live | [Play it](https://e1m1-resume.element-bendr.workers.dev) |
-| [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built | [Code](https://github.com/element-bendr/chronoquill) |
+| [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built and tested | [Code](https://github.com/element-bendr/chronoquill) |
 | [Newsharness](#newsharness) | AI news pipeline you can inspect | Working prototype | Walkthrough on request |
 | [ArtSports Content OS](#artsports-content-os) | AI content planning for a client | Built | Private client work |
 | [Memory OS and Mnemos](#memory-os-and-mnemos) | Memory for AI coding agents | Internal tools and prototype | Walkthrough on request |
@@ -62,9 +62,10 @@ My résumé as a short 3D game in the browser.
 
 ## ChronoQuill
 
-Scheduled WhatsApp publishing that doesn't double-post.
+Scheduled WhatsApp publishing that doesn't double-post, even after a crash.
 
-- **What it does:** queues messages, sends them on schedule, prevents duplicates, and recovers after a missed send. It runs as a service with a command-line interface.
+- **What it does:** sends one approved message per chat per day, and catches up if the computer was off at the scheduled time.
+- **The hard part:** a crash in the middle of a send. Each send claims its day in the database first, so a restart never sends it again. If nobody can know whether a message went out, it asks a person to check. A test kills the program mid-send to prove this.
 - **Stack:** Node.js, TypeScript, SQLite, Baileys, systemd.
 - **Code:** [public](https://github.com/element-bendr/chronoquill).
 
