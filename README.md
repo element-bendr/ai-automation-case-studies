@@ -14,7 +14,6 @@ Each project below shows one ability. Live work comes first; prototypes are labe
 | [e1m1](#e1m1-playable-résumé) | Interactive 3D in the browser | Live | [Play it](https://e1m1-resume.element-bendr.workers.dev) |
 | [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built and tested | [Code](https://github.com/element-bendr/chronoquill) |
 | [Newsharness](#newsharness) | AI news pipeline you can inspect | Working prototype | Walkthrough on request |
-| [ArtSports Content OS](#artsports-content-os) | AI content planning for a client | Built | Private client work |
 | [Memory OS and Mnemos](#memory-os-and-mnemos) | Memory for AI coding agents | Internal tools and prototype | Walkthrough on request |
 
 ## KPDC education websites
@@ -78,13 +77,6 @@ A daily news pipeline where every AI summary can be traced back to its sources.
 - **What it does:** collects stories on a schedule, groups related ones, drafts articles and records where each claim came from.
 - **Stack:** Cloudflare Agents SDK, Durable Objects, D1, R2, Workers AI.
 - **Status:** working prototype; its test suite passes.
-
-## ArtSports Content OS
-
-Content planning and caption drafting for a client's Instagram.
-
-- **What it does:** builds a posting calendar, drafts captions with an AI model, checks them against rules and falls back to safe defaults. A person reviews the output each day.
-- **Code:** private client work.
 
 ## Memory OS and Mnemos
 
