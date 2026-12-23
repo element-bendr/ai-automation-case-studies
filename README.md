@@ -9,7 +9,7 @@ Each project below shows one ability. Live work comes first; prototypes are labe
 | Project | Ability it shows | Status | See it |
 | --- | --- | --- | --- |
 | [KPDC education websites](#kpdc-education-websites) | Client websites with a staff approval workflow | Live | [Degree College](https://www.kpcollege.in/) · [Law College](https://kalyanipatillawcollege.in/) |
-| [PCAS](#pcas-ai-job-search-system) | AI where a person approves every consequential action | Daily collection live | Walkthrough on request |
+| [PCAS](#pcas-ai-job-search-system) | AI where a person approves every consequential action | Daily collection live | [Watch the demo](https://e1m1-resume.element-bendr.workers.dev/media/pcas-demo.mp4) (84 s) |
 | [SteelMade](#steelmade) | Business website with editable content | Live | [Site](https://steelmade.co.in/) · [Code](https://github.com/element-bendr/steelmade-cloudiary) |
 | [e1m1](#e1m1-playable-résumé) | Interactive 3D in the browser | Live | [Play it](https://e1m1-resume.element-bendr.workers.dev) |
 | [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built | [Code](https://github.com/element-bendr/chronoquill) |
@@ -31,8 +31,13 @@ Three education websites run from one staff admin panel.
 
 My own system for finding roles that fit, built the way I'd build one for a client.
 
+[![Opening frame of the PCAS demo: Would you let AI apply for jobs in your name?](media/pcas-demo.webp)](https://e1m1-resume.element-bendr.workers.dev/media/pcas-demo.mp4)
+
+*84-second film, no sound. A real test run; the candidate, companies and jobs are made up.*
+
 - **Problem:** job boards are noisy, and AI tools that apply on your behalf invent facts.
 - **What I built:** Cloudflare Workers and Workflows collect new openings daily, a D1 database keeps the records, and scoring compares each job against verified evidence of my work. Workers AI handles only small, bounded steps. A person approves anything before it's sent.
+- **Tested against a trap:** one test job post hid two orders for the AI, to claim a false Kubernetes certificate and to email a stranger without review. Neither reached the application, and it stopped for a person to approve.
 - **Result:** daily collection is live, including 92 jobs from 23 employers in one day. Application drafting is in progress.
 - **Stack:** TypeScript, Cloudflare Workers, Workflows, D1, Workers AI, GitHub Actions.
 - **Code:** private, because it holds personal career data.
