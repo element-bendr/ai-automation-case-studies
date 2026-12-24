@@ -15,7 +15,7 @@ Each project below shows one ability. Live work comes first; prototypes are labe
 | [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built and tested | [Code](https://github.com/element-bendr/chronoquill) |
 | [Newsharness](#newsharness) | AI news pipeline you can inspect | Working prototype | Walkthrough on request |
 | [ArtSports Content OS](#artsports-content-os) | AI content planning for a client | Built | Private client work |
-| [Memory OS and Mnemos](#memory-os-and-mnemos) | Memory for AI coding agents | Internal tools and prototype | Walkthrough on request |
+| [Memory OS](#memory-os) | Memory for AI coding agents | Internal tool | Walkthrough on request |
 
 ## KPDC education websites
 
@@ -86,12 +86,9 @@ Content planning and caption drafting for a client's Instagram.
 - **What it does:** builds a posting calendar, drafts captions with an AI model, checks them against rules and falls back to safe defaults. A person reviews the output each day.
 - **Code:** private client work.
 
-## Memory OS and Mnemos
+## Memory OS
 
-Tools that help AI coding agents keep project knowledge between sessions.
-
-- **Memory OS:** stores reviewed project knowledge in Git and keeps task state separate. I use it in my own work.
-- **Mnemos:** an earlier prototype for turning web pages and PDFs into reviewable notes. Not maintained.
+Helps AI coding agents keep project knowledge between sessions. It stores reviewed project knowledge in Git and keeps task state separate. I use it in my own work.
 
 ## What's not here
 
