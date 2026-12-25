@@ -13,7 +13,7 @@ Each project below shows one ability. Live work comes first; prototypes are labe
 | [SteelMade](#steelmade) | Business website with editable content | Live | [Site](https://steelmade.co.in/) · [Code](https://github.com/element-bendr/steelmade-cloudiary) |
 | [e1m1](#e1m1-playable-résumé) | Interactive 3D in the browser | Live | [Play it](https://e1m1-resume.element-bendr.workers.dev) |
 | [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built and tested | [Code](https://github.com/element-bendr/chronoquill) |
-| [Newsharness](#newsharness) | AI news pipeline you can inspect | Working prototype | Walkthrough on request |
+| [Newsharness](#newsharness) | AI news pipeline you can inspect | Live, runs daily | Walkthrough on request |
 | [ArtSports Content OS](#artsports-content-os) | AI content planning for a client | Built | Private client work |
 | [Memory OS](#memory-os) | Memory for AI coding agents | Internal tool | Walkthrough on request |
 
@@ -73,11 +73,11 @@ Scheduled WhatsApp publishing that doesn't double-post, even after a crash.
 
 ## Newsharness
 
-A daily news pipeline where every AI summary can be traced back to its sources.
+A daily news pipeline that writes a short AI briefing and lists the articles behind it.
 
-- **What it does:** collects stories on a schedule, groups related ones, drafts articles and records where each claim came from.
+- **What it does:** collects stories every day, groups related ones and writes the briefing. It can also draft articles, which a person reviews before anything is published.
 - **Stack:** Cloudflare Agents SDK, Durable Objects, D1, R2, Workers AI.
-- **Status:** working prototype; its test suite passes.
+- **Status:** live, running daily on Cloudflare's free plan.
 
 ## ArtSports Content OS
 
