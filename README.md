@@ -13,7 +13,7 @@ Each project below shows one ability. Live work comes first; prototypes are labe
 | [SteelMade](#steelmade) | Business website with editable content | Live | [Site](https://steelmade.co.in/) · [Code](https://github.com/element-bendr/steelmade-cloudiary) |
 | [e1m1](#e1m1-playable-résumé) | Interactive 3D in the browser | Live | [Play it](https://e1m1-resume.element-bendr.workers.dev) |
 | [ChronoQuill](#chronoquill) | Reliable scheduled automation | Built and tested | [Code](https://github.com/element-bendr/chronoquill) |
-| [Newsharness](#newsharness) | AI news pipeline you can inspect | Live, runs daily | Walkthrough on request |
+| [Newsharness](#newsharness) | AI news pipeline you can inspect | Live, runs daily | [Watch the demo](https://e1m1-resume.element-bendr.workers.dev/media/newsharness-demo.mp4) (75 s) |
 | [ArtSports Content OS](#artsports-content-os) | AI content planning for a client | Built | Private client work |
 | [Memory OS](#memory-os) | Memory for AI coding agents | Internal tool | Walkthrough on request |
 
@@ -75,7 +75,12 @@ Scheduled WhatsApp publishing that doesn't double-post, even after a crash.
 
 A daily news pipeline that writes a short AI briefing and lists the articles behind it.
 
+[![Newsharness demo: a 3D graph of ten news topics, one thread for each source](media/newsharness-demo.webp)](https://e1m1-resume.element-bendr.workers.dev/media/newsharness-demo.mp4)
+
+*75-second film, no sound. Drawn by the app's own graph code, with a briefing written by its real AI model; the outlets and headlines are made up.*
+
 - **What it does:** collects stories every day, groups related ones and writes the briefing. It can also draft articles, which a person reviews before anything is published.
+- **Signal graph:** every hour it reads 16 news sites and six Bluesky accounts, then shows who posted on each topic, which headlines are identical and which were changed later. It counts outlets; it doesn't judge them.
 - **Stack:** Cloudflare Agents SDK, Durable Objects, D1, R2, Workers AI.
 - **Status:** live, running daily on Cloudflare's free plan.
 
